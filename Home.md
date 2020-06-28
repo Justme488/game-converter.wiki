@@ -13,7 +13,7 @@ This is a shell script with zenity to convert game formats:
 * ciso (Tool to convert Sony PSP iso to ciso)
 * libsdl1.2debian (Simple DirectMedia Layer library)
 * Zenity (Program to display GTK+ dialogs)
-* chdman V4 (0.145) - (Needed for some Sega Dreamcast)(Included)
+* chdman V4 (0.145) (Included) (Needed for some Sega Dreamcast)
 * chdman V5 (0.221) (Included)
 
 ### Special thanks to the people who helped me with this:
