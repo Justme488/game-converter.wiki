@@ -19,4 +19,4 @@ This is a shell script with zenity to convert game formats:
 ### Special thanks to the people who helped me with this:
 * KickMeElmo - Getting me interested in shell scripts and compiling from source.
 * DanTheMan827 - Helping with code and formatting.
-* KMFDManic - Sharing his wealth of knowledge, and giving me some really good ideas.
+* KMFDManic - Sharing his wealth of knowledge with various game formats, and giving me some really good ideas.
