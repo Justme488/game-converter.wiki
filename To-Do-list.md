@@ -1,0 +1,2 @@
+* Currently I have the progress bar set to --pulsate (it just moves back and forth until the process finshes)
+I would like to make the progress bar actually work, so if anyone has any ideas, please let me know.
