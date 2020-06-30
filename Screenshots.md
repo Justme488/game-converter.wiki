@@ -15,6 +15,9 @@
 ### Select output location
 ![Screenshot](https://github.com/Justme488/game-converter/blob/master/screenshots/gc5.png)
 
+### Select cso compression level
+![Screenshot](https://github.com/Justme488/game-converter/blob/master/screenshots/gc9.png)
+
 ### Error if you select the wrong filetype
 ![Screenshot](https://github.com/Justme488/game-converter/blob/master/screenshots/gc6.png)
 
