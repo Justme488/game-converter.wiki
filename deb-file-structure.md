@@ -1,4 +1,4 @@
-This is the file structure for the .deb file
+This is the file structure for the deb file
 
 ```
 /
