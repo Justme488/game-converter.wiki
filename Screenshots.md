@@ -22,6 +22,7 @@
 ![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc7.png)
 
 ### Converting screen (progress just moves back and forth for now - working on that)
+### Pull Requests are welcome if you know how to get a working progress bar, or any other fixes
 ![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc8.png)
 
 ### Asks if you have any more files to convert
