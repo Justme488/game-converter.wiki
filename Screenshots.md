@@ -25,7 +25,7 @@
 ![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc8.png)
 
 ### Batch converting screen (Coming Soon)
-![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc8.png)
+![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/progress.gif)
 
 ### Asks if you have any more files to convert
 ![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc9.png)
