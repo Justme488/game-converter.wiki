@@ -24,7 +24,7 @@
 ### Single converting screen (progress just moves back and forth)
 ![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc8.png)
 
-### Batch converting screen (Coming Soon)
+### Batch converting screen</br> (Just an example - It isn't this fast)
 ![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/progress.gif)
 
 ### Asks if you have any more files to convert
