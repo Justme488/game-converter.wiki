@@ -1,7 +1,10 @@
 This is the file structure for the deb file
 
 ```
-/
+game-converter
+|
+├── DEBIAN
+│   └── control
 └── usr
     ├── bin
     │   ├── chdman4
