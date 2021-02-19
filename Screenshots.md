@@ -1,5 +1,8 @@
 ## Screenshots
 
+### Creates a shortcut in your menu (Accessories > Game Converter)
+![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc-menu-shortcut.png)
+
 ### Select type of conversion
 ![Screenshot](https://github.com/Justme488/screenshots/blob/master/game-converter/gc1.png)
 
